@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ที่พักในจังหวัดกำแพงเพชร</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Sarabun', sans-serif;
+      background: #f0fff0;
+      padding: 40px;
+      color: #1b3d1b;
+      font-size: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 36px;
+      color: #2e7d32;
+      margin-bottom: 40px;
+    }
+
+    /* ▼▼ เมนูดรอปดาวน์ด้านขวาบน ▼▼ */
+    .navbar {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+    }
+
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropbtn {
+      background-color: #4caf50;
+      color: white;
+      padding: 12px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .dropbtn:hover {
+      background-color: #388e3c;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      right: 0;
+      background-color: #ffffff;
+      min-width: 160px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+      border-radius: 8px;
+      z-index: 1;
+    }
+
+    .dropdown-content a {
+      color: #1b3d1b;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #f1f1f1;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    /* ▲▲ เมนูดรอปดาวน์ด้านขวาบน ▲▲ */
+
+    .hotel-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .hotel {
+      background: #fff;
+      border: 2px solid #a5d6a7;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .hotel:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .hotel img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .hotel-content {
+      padding: 16px;
+    }
+
+    .hotel-content h2 {
+      font-size: 22px;
+      margin: 0 0 10px;
+      color: #2e7d32;
+    }
+
+    .hotel-content a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 16px;
+      background-color: #4caf50;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background-color 0.2s ease;
+    }
+
+    .hotel-content a:hover {
+      background-color: #388e3c;
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- เมนูดรอปดาวน์ -->
+  <div class="navbar">
+    <div class="dropdown">
+      <button class="dropbtn">เมนู</button>
+      <div class="dropdown-content">
+        <a href="park.html">อุทยาน</a>
+        <a href="hotel.html">ที่พัก</a>
+        <a href="restaurant.html">ร้านอาหาร</a>
+      </div>
+    </div>
+  </div>
+
+  <h1>ที่พักในจังหวัดกำแพงเพชร</h1>
+
+  <div class="hotel-list">
+
+    <div class="hotel">
+      <img src="https://www.chuwab.com/images/hotel/1/90/2390/bimg_20170606171613.jpg" alt="โรงแรมชากังราว">
+      <div class="hotel-content">
+        <h2>โรงแรมชากังราว</h2>
+        <a href="hotel1.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="hotel">
+      <img src="https://d23e6w66rgwdf8.cloudfront.net/images/hotels/id/453808/hotel_453808_1524803341_907130881.JPG" alt="โซดารีสอร์ท">
+      <div class="hotel-content">
+        <h2>โซดารีสอร์ท</h2>
+        <a href="hotel2.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="hotel">
+      <img src="https://ik.imagekit.io/tvlk/apr-asset/dgXfoyh24ryQLRcGq00cIdKHRmotrWLNlvG-TxlcLxGkiDwaUSggleJNPRgIHCX6/hotel/asset/20018393-6bd9a876c8bbd1f67671f5ac9ba73ff6.jpeg?_src=imagekit&tr=c-at_max" alt="เอฟไอจี บูทีก โฮเทล">
+      <div class="hotel-content">
+        <h2>เอฟไอจี บูทีก โฮเต็ล</h2>
+        <a href="hotel3.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="hotel">
+      <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/101112986.jpg?k=bfc378322889c4b0264d708aa0f13585d9ca7dc59607efd5cfce7082824c2ec5&o=&hp=1" alt="Navarat Hotel">
+      <div class="hotel-content">
+        <h2>Navarat Hotel</h2>
+        <a href="hotel4.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="hotel">
+      <img src="https://www.chillpainai.com/src/wewakeup/scoop/images/1b0a245320b5b0c61df19f7392e8c518a3c1e087.jpg" alt="P Paradise Hotel">
+      <div class="hotel-content">
+        <h2>P Paradise Hotel</h2>
+        <a href="hotel5.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="hotel">
+      <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/674672164.jpg?k=0fc4e59b27a51cd2672412a694916c1e8f0d80c4f56ad6db8e3eaf73eac6635f&o=" alt="ลีลาววดี รีสอร์ท">
+      <div class="hotel-content">
+        <h2>ลีลาววดี รีสอร์ท</h2>
+        <a href="hotel6.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="hotel">
+      <img src="https://lh3.googleusercontent.com/p/AF1QipOIADqptnt3NNLFo3k2eV7-_GrzrcFk_hy8WeeG=w1080-h608-p-no-v0" alt="ไม้ใหญ่ รีสอร์ท">
+      <div class="hotel-content">
+        <h2>ไม้ใหญ่ รีสอร์ท</h2>
+        <a href="hotel7.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="hotel">
+      <img src="https://p16-va.lemon8cdn.com/tos-alisg-v-a3e477-sg/ooAIAIiAbdeELJUecAQuDK6uI73G7ELTgenDAK~tplv-tej9nj120t-origin.webp" alt="วนาลีรีสอร์ท">
+      <div class="hotel-content">
+        <h2>วนาลีรีสอร์ท</h2>
+        <a href="hotel8.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="hotel">
+      <img src="https://www.chillpainai.com/src/wewakeup/scoop/images/8b210bc4030fc58f8189e63d8bb296cf249f56f1.jpg" alt="White Wall Riverfront Hotel">
+      <div class="hotel-content">
+        <h2>White Wall Riverfront Hotel</h2>
+        <a href="hotel9.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="hotel">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.RZ6q6iv9M8ADP6RIzLk-WQHaFj?pid=Api&P=0&h=220" alt="Home By The Bridge">
+      <div class="hotel-content">
+        <h2>Home By The Bridge</h2>
+        <a href="hotel10.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

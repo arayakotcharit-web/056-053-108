@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>อุทยานในจังหวัดกำแพงเพชร</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Sarabun', sans-serif;
+      background: #f0fff4;
+      padding: 40px;
+      color: #1b3d1b;
+      font-size: 20px;
+      margin: 0;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 36px;
+      color: #2e7d32;
+      margin-bottom: 40px;
+    }
+
+    /* 🔽 เมนูดรอปดาวน์ */
+    .navbar {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+    }
+
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropbtn {
+      background-color: #4caf50;
+      color: white;
+      padding: 12px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      right: 0;
+      background-color: #fff;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      border-radius: 8px;
+      z-index: 1;
+    }
+
+    .dropdown-content a {
+      color: #1b3d1b;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      font-size: 18px;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #f1f1f1;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    .dropdown:hover .dropbtn {
+      background-color: #388e3c;
+    }
+
+    /* 🔽 รายการอุทยาน */
+    .park-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .park {
+      background: #fff;
+      border: 2px solid #a5d6a7;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    .park img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .park-content {
+      padding: 16px;
+    }
+
+    .park-content h2 {
+      font-size: 22px;
+      margin: 0 0 10px;
+      color: #2e7d32;
+    }
+
+    .park-content a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 16px;
+      background-color: #4caf50;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+
+    .park-content a:hover {
+      background-color: #388e3c;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔽 เมนูดรอปดาวน์ -->
+  <div class="navbar">
+    <div class="dropdown">
+      <button class="dropbtn">เมนู</button>
+      <div class="dropdown-content">
+        <a href="parks.html">อุทยาน</a>
+        <a href="hotel.html">ที่พัก</a>
+        <a href="restaurant.html">ร้านอาหาร</a>
+      </div>
+    </div>
+  </div>
+
+  <h1>อุทยานในจังหวัดกำแพงเพชร</h1>
+
+  <div class="park-list">
+
+    <div class="park">
+      <img src="https://www.gplace.com/include/img_res/3/33/gp5ccf1e0d44eae.jpg" alt="อุทยานคลองลาน">
+      <div class="park-content">
+        <h2>อุทยานแห่งชาติคลองลาน</h2>
+        <a href="park1.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="park">
+      <img src="https://kpp-local.go.th/demo/tmp/aef31c8b05377cbcaaf42950634fb87b.png" alt="อุทยานแม่วงก์">
+      <div class="park-content">
+        <h2>อุทยานแห่งชาติแม่วงก์</h2>
+        <a href="park2.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="park">
+      <img src="https://f.ptcdn.info/461/033/000/1437015634-Getza80JPG-o.jpg" alt="อุทยานประวัติศาสตร์">
+      <div class="park-content">
+        <h2>อุทยานประวัติศาสตร์กำแพงเพชร</h2>
+        <a href="park3.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="park">
+      <img src="https://www.touronthai.com/gallery/photo/1001006/k_klongnamlai04.jpg" alt="น้ำตกคลองน้ำไหล">
+      <div class="park-content">
+        <h2>น้ำตกคลองน้ำไหล</h2>
+        <a href="park4.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="park">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.9aiRgfA1J_RhPABUQd4zPwHaE7?pid=Api&P=0&h=220" alt="น้ำตกเต่าดำ">
+      <div class="park-content">
+        <h2>น้ำตกเต่าดำ</h2>
+        <a href="park5.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="park">
+      <img src="https://arit.kpru.ac.th/ap2/local/contents/vijit_p/tourism/thumbs/thumb_a0031.webp" alt="สิริจิตอุทยาน">
+      <div class="park-content">
+        <h2>สิริจิตอุทยาน</h2>
+        <a href="park6.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="park">
+      <img src="https://www.bloggang.com/data/m/morkmek/picture/1710586389.jpg" alt="วัดพระแก้ว">
+      <div class="park-content">
+        <h2>วัดพระแก้ว (ในอุทยานประวัติศาสตร์)</h2>
+        <a href="park7.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="park">
+      <img src="http://www.huexonline.com/uploads/medias/image/009_SukhothaiKingdom/05_KamphaengPhet/86_PhraThati/PhraThati_03.jpg" alt="วัดพระธาตุ">
+      <div class="park-content">
+        <h2>วัดพระธาตุ (ในอุทยานประวัติศาสตร์)</h2>
+        <a href="park8.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="park">
+      <img src="https://p16-va.lemon8cdn.com/tos-alisg-v-a3e477-sg/ogfUJ94AEchFoA9TtAGEebaA2Y8fDGAi2fwIzA~tplv-tej9nj120t-origin.webp" alt="วัดช้างรอบ">
+      <div class="park-content">
+        <h2>วัดช้างรอบ (ในอุทยานประวัติศาสตร์)</h2>
+        <a href="park9.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="park">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.zD_wigvAD-dRv8HQmvYowwHaFj?pid=Api&P=0&h=220" alt="บ่อน้ำพุร้อนพระร่วง">
+      <div class="park-content">
+        <h2>บ่อน้ำพุร้อนพระร่วง</h2>
+        <a href="park10.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

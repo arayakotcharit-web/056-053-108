@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>ร้านอาหารในจังหวัดกำแพงเพชร</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Sarabun', sans-serif;
+      background: #f6fff6;
+      padding: 40px;
+      color: #1b3d1b;
+      font-size: 20px;
+      margin: 0;
+    }
+    h1 {
+      text-align: center;
+      font-size: 36px;
+      color: #2e7d32;
+      margin-bottom: 40px;
+    }
+
+    /* 🔽 เมนูดรอปดาวน์ */
+    .navbar {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+    }
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+    .dropbtn {
+      background-color: #4caf50;
+      color: white;
+      padding: 12px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      right: 0;
+      background-color: #fff;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      border-radius: 8px;
+      z-index: 1;
+    }
+    .dropdown-content a {
+      color: #1b3d1b;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      font-size: 18px;
+    }
+    .dropdown-content a:hover {
+      background-color: #f1f1f1;
+    }
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    .dropdown:hover .dropbtn {
+      background-color: #388e3c;
+    }
+
+    /* 🔽 กล่องร้านอาหาร */
+    .restaurant-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    .restaurant {
+      background: #fff;
+      border: 2px solid #a5d6a7;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      transition: transform 0.2s ease;
+    }
+    .restaurant:hover {
+      transform: scale(1.05);
+    }
+    .restaurant img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .restaurant-content {
+      padding: 16px;
+    }
+    .restaurant-content h2 {
+      font-size: 22px;
+      margin: 0 0 10px;
+      color: #2e7d32;
+    }
+    .restaurant-content a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 16px;
+      background-color: #4caf50;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .restaurant-content a:hover {
+      background-color: #388e3c;
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- 🔽 เมนูดรอปดาวน์ -->
+  <div class="navbar">
+    <div class="dropdown">
+      <button class="dropbtn">เมนู</button>
+      <div class="dropdown-content">
+        <a href="park.html">อุทยาน</a>
+        <a href="hotel.html">ที่พัก</a>
+        <a href="restaurant.html">ร้านอาหาร</a>
+      </div>
+    </div>
+  </div>
+
+  <h1>ร้านอาหารในจังหวัดกำแพงเพชร</h1>
+
+  <div class="restaurant-list">
+
+    <div class="restaurant">
+      <img src="https://img.wongnai.com/p/1920x0/2024/05/04/2ac1c988e78c486da6ec1e0cd98e32e3.jpg" alt="บ้านริมน้ำ" />
+      <div class="restaurant-content">
+        <h2>บ้านริมน้ำ</h2>
+        <a href="restaurant1.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="restaurant">
+      <img src="https://files.thailandtourismdirectory.go.th/assets/upload/2018/11/20/2018112054cafa3a6d69c189cf2df3978fbdd435095432.jpg" alt="ครัวริมคลอง" />
+      <div class="restaurant-content">
+        <h2>ครัวริมคลอง</h2>
+        <a href="restaurant2.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="restaurant">
+      <img src="https://p16-va.lemon8cdn.com/tos-alisg-v-a3e477-sg/oAQBoAjAiA8AI8igyNREkk8fLny2Chem3EBFdk~tplv-tej9nj120t-origin.webp" alt="โรงนาคาเฟ่" />
+      <div class="restaurant-content">
+        <h2>โรงนาคาเฟ่</h2>
+        <a href="restaurant3.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="restaurant">
+      <img src="https://img.wongnai.com/p/1920x0/2022/07/31/c639d7938c3e4b8fb8622868edcd4193.jpg" alt="สุภา โภชนา" />
+      <div class="restaurant-content">
+        <h2>สุภา โภชนา</h2>
+        <a href="restaurant4.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="restaurant">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq-PhudspUxFtLUx6mcy4Sw4Vtf_mWG-lEEQNLrqiUIpcOssIE27OfeRh6Mq9gLe9VYSqbqN4lc64HZgfwr5tUEOjkNn3T8SGLBWD1pQDNpNM1YXTh7xvsx7HrIdWvWSOcfvEilf7HND4/s1600/Untitled-4.jpg" alt="แม่ปิงริเวอร์ไซด์" />
+      <div class="restaurant-content">
+        <h2>แม่ปิงริเวอร์ไซด์</h2>
+        <a href="restaurant5.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="restaurant">
+      <img src="https://kpp-local.go.th/demo/files/com_stuff/2024-06_4f89bf56c7b2780.jpg" alt="ก๋วยเตี๋ยวเรือ เป่าปากชามกะลา" />
+      <div class="restaurant-content">
+        <h2>ก๋วยเตี๋ยวเรือ เป่าปากชามกะลา</h2>
+        <a href="restaurant6.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="restaurant">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.s5Pm5d6IC5Q-gsfldo19ygHaEj?pid=Api&P=0&h=220" alt="วังอังบ่อชาบู" />
+      <div class="restaurant-content">
+        <h2>วังอังบ่อชาบู</h2>
+        <a href="restaurant7.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="restaurant">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.z5dcyyLeJYLMV4212mjShQHaE8?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="บ้านสล็อตคาเฟ่" />
+      <div class="restaurant-content">
+        <h2>บ้านสล็อตคาเฟ่</h2>
+        <a href="restaurant8.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="restaurant">
+      <img src="https://sls-prod.api-onscene.com/partner_files/trueidintrend/422249/d03f21e5-3d46-490c-9c06-cebca21c8f82.jpeg" alt="มีดีคาเฟ่" />
+      <div class="restaurant-content">
+        <h2>มีดีคาเฟ่</h2>
+        <a href="restaurant9.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+    <div class="restaurant">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.SlSAQTAqnWuOz8rONxP2AAHaEK?pid=Api&P=0&h=220" alt="สเต็กลุงหยิก" />
+      <div class="restaurant-content">
+        <h2>สเต็กลุงหยิก</h2>
+        <a href="restaurant10.html">ดูรายละเอียด</a>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
